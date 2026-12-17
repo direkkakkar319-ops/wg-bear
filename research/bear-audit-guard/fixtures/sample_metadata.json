@@ -1,0 +1,54 @@
+{
+  "pkg:npm/express@4.18.2": {
+    "depsdev_status": "ok",
+    "scorecard_score": 6.4,
+    "scorecard_date": "2026-08-01",
+    "signed_releases_score": 0,
+    "attestations": [],
+    "osv_vulns": 0,
+    "archived": false,
+    "latest_version": "5.0.1"
+  },
+  "pkg:npm/%40sigstore/verify@1.1.0": {
+    "depsdev_status": "ok",
+    "scorecard_score": 7.8,
+    "scorecard_date": "2026-12-01",
+    "signed_releases_score": -1,
+    "attestations": [
+      "https://search.sigstore.dev/?logIndex=123456"
+    ],
+    "osv_vulns": 0,
+    "archived": false,
+    "latest_version": "1.1.0"
+  },
+  "pkg:npm/lodash@4.17.21": {
+    "depsdev_status": "ok",
+    "scorecard_score": 4.1,
+    "scorecard_date": "2026-11-25",
+    "signed_releases_score": 0,
+    "attestations": [],
+    "osv_vulns": 1,
+    "archived": false,
+    "latest_version": "4.17.21"
+  },
+  "pkg:npm/body-parser@1.20.2": {
+    "depsdev_status": "ok",
+    "scorecard_score": 5.5,
+    "scorecard_date": "2026-12-10",
+    "signed_releases_score": 0,
+    "attestations": [],
+    "osv_vulns": 0,
+    "archived": true,
+    "latest_version": "2.0.1"
+  },
+  "pkg:npm/internal-helper@0.9.0": {
+    "depsdev_status": "not_found",
+    "scorecard_score": null,
+    "scorecard_date": null,
+    "signed_releases_score": null,
+    "attestations": [],
+    "osv_vulns": 0,
+    "archived": false,
+    "latest_version": "2026.12.0"
+  }
+}
